@@ -1,0 +1,28 @@
+databaseChangeLog:
+  - changeSet:
+      id: 001-create-all-tables
+      author: Eshwari Chavan
+      comment: create all required tables
+      changes:
+        - sqlFile:
+            dbms: postgresql
+            encoding: utf8
+            path: 001-create-tables.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+            stripComments: true
+
+
+
+  - changeSet:
+      id: 002-create-enums
+      author: Eshwari Chavan
+      comment: create all required enums for the table
+      changes:
+        - sqlFile:
+            dbms: postgresql
+            encoding: utf8
+            path: 002-create-enums.sql
+            relativeToChangelogFile: true
+            splitStatements: true
+            stripComments: true
